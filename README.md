@@ -1,7 +1,6 @@
 # redacting-logger
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-redacting-logger)](https://pypi.org/project/trysac-redacting-logger/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-redacting-logger)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u039-redacting-logger/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u039-redacting-logger/actions/workflows/ci.yml)
 
 JSON log formatter and filter for stdlib logging that redacts secrets and personal data by key name and by bounded value patterns
@@ -14,10 +13,12 @@ does not work. This library redacts by key name and by value pattern before anyt
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-redacting-logger
+pip install "git+https://github.com/Trysac/u039-redacting-logger"
 # or
-uv add trysac-redacting-logger
+uv add "git+https://github.com/Trysac/u039-redacting-logger"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies. The install name is
